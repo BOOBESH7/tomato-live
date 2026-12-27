@@ -1,0 +1,25 @@
+services:
+  migrate:
+    volumes:
+      - type: bind
+        source: 'Z:\TOMATO\tomato-live\app'
+        target: /app/app
+        read_only: true
+  api:
+    volumes:
+      - type: bind
+        source: 'Z:\TOMATO\tomato-live\app'
+        target: /app/app
+        read_only: true
+  worker:
+    volumes:
+      - type: bind
+        source: 'Z:\TOMATO\tomato-live\app'
+        target: /app/app
+        read_only: true
+  beat:
+    volumes:
+      - type: bind
+        source: 'Z:\TOMATO\tomato-live\app'
+        target: /app/app
+        read_only: true

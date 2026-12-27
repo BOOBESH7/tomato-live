@@ -1,0 +1,7 @@
+.env
+.env.simulator
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+celerybeat-schedule
